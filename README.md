@@ -47,4 +47,5 @@ GIS の基本的な概念から、地理空間データの扱い方、
 ## 関連リンク
 
 - [Software Design（技術評論社）](https://gihyo.jp/magazine/SD)
-- [ESRIジャパン](https://www.esrij.com/)
+- [ESRIジャパン株式会社](https://www.esrij.com/)
+- [ArcGIS Developers 開発リソース集](https://esrijapan.github.io/arcgis-dev-resources/)
