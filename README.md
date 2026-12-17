@@ -23,7 +23,7 @@ GIS を活用したアプリケーション開発を学ぶことができます�
 
 | 回 | サンプルコード | デモページ |
 |---|---|---|
-| 第1回 | [ep01](./ep01/) | [デモを見る](https://esrijapan.github.io/gis-for-engineers/ep01/) |
+| 第1回 | [ep01](./ep01/index.html) | [デモを見る](https://esrijapan.github.io/gis-for-engineers/ep01/) |
 
 ※ サンプルコードとデモページは、連載の進行に合わせて追加します。
 
