@@ -1,1 +1,44 @@
-aaaa
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ArcGIS Maps SDK for JavaScript - 地図表示</title>
+
+  <!-- 地図表示領域のスタイル -->
+  <style>
+    html,
+    body {
+      height: 100%;
+      margin: 0;
+    }
+  </style>
+
+  <!-- ArcGIS API キーの設定 -->
+  <script>
+    globalThis.esriConfig = {
+      apiKey: "AAPTarmrMcyqqkZTB3UIELtliaA..oHuOh3aTfPKvSkv8Z2hmCic_f_yvJTgu8xaJFvowmhkahYh2w6sdid7ZGYZEERatD5TgP4OHEWkJTJB5g00hWaUIyiwUR_3-xfBxx0JXwewPVY6xyuBUXQtsnL1yxDKvTdMcxv07buNo3m8zBCTOVb_0-MVocrMMVBn23OeIFIj52Q_G9iRg_7inU6KkzxDk5X2EluptBFNQNd2aOCo3AiaTDqAMqoaIrj-yFts6ucEaBVFwIoKxdonhjhwkPVw.AT1_3v6y1zTs"
+    };
+  </script>
+
+  <!-- ArcGIS Maps SDK for JavaScript -->
+ <script type="module" src="https://js.arcgis.com/5.2/"></script>
+
+</head>
+
+<body>
+
+  <!-- 富士山周辺の地形図を表示 -->
+  <arcgis-map
+    basemap="arcgis/topographic"
+    center="138.727363, 35.360626"
+    zoom="13">
+
+    <!-- ズーム操作 -->
+    <arcgis-zoom slot="top-left"></arcgis-zoom>
+
+  </arcgis-map>
+
+</body>
+</html>
